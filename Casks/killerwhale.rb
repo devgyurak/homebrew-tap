@@ -2,9 +2,9 @@
 cask "killerwhale" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.1"
-  sha256 arm:   "66b373bd8cc911f04c9f7cf6105475204c3f94f63d2824fe685ddfc514de1d30",
-         intel: "a435e51fa9538c01a9ec778f18aa33ccd481112e5e5160df4e37d3558bf633db"
+  version "0.1.2"
+  sha256 arm:   "85f6875c6210217727ce030c3184102cabe3cb5530c28b49d2cba16a3d7abc6c",
+         intel: "5ae33393ea497e294843640b9cdbe13ca8281976489354bdfc171f4993c74acc"
 
   url "https://github.com/devgyurak/killerwhale/releases/download/v#{version}/killerwhale-#{version}-macos-#{arch}.dmg"
   name "killerwhale"
@@ -19,6 +19,7 @@ cask "killerwhale" do
   # Not all of the folder: the worktrees in it have work that may be nowhere else.
   zap trash: [
     "~/.killerwhale/avatars",
+    "~/.killerwhale/backup.git",
     "~/.killerwhale/backups",
     "~/.killerwhale/bench",
     "~/.killerwhale/checkpoints",
